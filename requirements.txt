@@ -1,0 +1,8 @@
+numpy==1.23.5
+pandas==2.3.2
+pinocchio==0.4.3
+PyQt5==5.15.11
+PyQt5_sip==12.9.1
+pytest==6.2.5
+tf_transformations==1.1.0
+transforms3d==0.4.2

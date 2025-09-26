@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.5.1-0-g916b5db  Build Version: 1.5.7152.31018
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="yunhai_robot">
+  <!-- 添加一个虚拟的世界链接来解决 KDL 根链接惯性问题 -->
+  <link name="world"/>
+  
+  <joint name="world_to_base" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0124361428998041 -2.94394869459948E-06 0.0434377972639623"
+        rpy="0 0 0" />
+      <mass
+        value="0.90893118424673" />
+      <inertia
+        ixx="0.000549411578682487"
+        ixy="1.31903319076906E-07"
+        ixz="2.12775782414237E-05"
+        iyy="0.00060770822058367"
+        iyz="2.08396694548604E-08"
+        izz="0.000667235863199026" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/base_link.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/base_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="0.000173922765625752 0.00332968854406561 -0.00738947859337048"
+        rpy="0 0 0" />
+      <mass
+        value="0.513903967614264" />
+      <inertia
+        ixx="0.000175148040834525"
+        ixy="-1.52868621609745E-08"
+        ixz="-5.58361348991494E-07"
+        iyy="0.000171885423976335"
+        iyz="-1.51599082031946E-06"
+        izz="0.000178393645060882" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link1.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.123"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.68"
+      upper="2.68"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="-0.14540606547081 -0.00838756659904384 0.00197271047587009"
+        rpy="0 0 0" />
+      <mass
+        value="0.613080901657464" />
+      <inertia
+        ixx="0.000307807178242109"
+        ixy="-0.000296918734910311"
+        ixz="-2.92521154091997E-07"
+        iyy="0.00256536346925728"
+        iyz="-2.68217393174766E-07"
+        izz="0.0026968516140283" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link2.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="link2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-3.31"
+      upper="0.0"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="-0.0108214809973669 -0.0613749839078252 0.00278771042084196"
+        rpy="0 0 0" />
+      <mass
+        value="0.615962620245455" />
+      <inertia
+        ixx="0.000400586211191617"
+        ixy="-1.83203577108638E-05"
+        ixz="9.3380526755824E-07"
+        iyy="0.000212362141784061"
+        iyz="2.09120322125223E-06"
+        izz="0.00039032355551231" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link3.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link3.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3"
+    type="revolute">
+    <origin
+      xyz="-0.28001 -0.053332 0"
+      rpy="0 0 -1.3831" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0.0"
+      upper="2.9670597283903604"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="-0.000133380248431306 -0.000497834928538797 -0.0240728217763663"
+        rpy="0 0 0" />
+      <mass
+        value="0.0795505357913756" />
+      <inertia
+        ixx="1.7635157315227E-05"
+        ixy="4.95049935663708E-07"
+        ixz="5.52148760974068E-08"
+        iyy="2.50352967283232E-05"
+        iyz="-2.03424568262182E-07"
+        izz="2.39578329169137E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link4.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link4.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint4"
+    type="revolute">
+    <origin
+      xyz="-0.021984 -0.25075 -0.0001"
+      rpy="1.5708 0 0" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.85"
+      upper="1.85"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="0.00140330671013761 -0.0578950041354039 -0.00223819595263778"
+        rpy="0 0 0" />
+      <mass
+        value="0.347308222408284" />
+      <inertia
+        ixx="0.000123383942663764"
+        ixy="-2.78526839525652E-06"
+        ixz="9.21837125255151E-08"
+        iyy="0.000193640973312421"
+        iyz="-8.18619888429146E-07"
+        izz="0.00013553511039371" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link5.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link5.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.3"
+      upper="1.3"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="1.43060757684665E-10 -1.75858605713157E-10 -0.00798093789368226"
+        rpy="0 0 0" />
+      <mass
+        value="0.0334669159775533" />
+      <inertia
+        ixx="3.44411587118523E-06"
+        ixy="5.27970587131424E-20"
+        ixz="-4.51020293580801E-14"
+        iyy="3.44411587118515E-06"
+        iyz="5.54421584960329E-14"
+        izz="5.96018605521561E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link6.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yunhai_robot/meshes/link6.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint6"
+    type="revolute">
+    <origin
+      xyz="0.003132 -0.090946 0"
+      rpy="1.5708 0 0.034424" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="1" />
+  </joint>
+</robot>

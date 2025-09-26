@@ -1,0 +1,45 @@
+1  run
+
+ros2  launch aruco_ros single.launch.py  marker_id:=26 marker_size:=0.027   eye:="right"  ref_frame:=/base_link
+    ```
+    
+ * Visualize the result
+ 
+ros2 run image_view image_view image:=/aruco_single/result
+
+
+
+
+ros2 topic echo /aruco_single/pose
+header:
+  stamp:
+    sec: 1757562261
+    nanosec: 464575195
+  frame_id: stereo_gazebo_right_camera_optical_frame
+pose:
+  position:
+    x: -0.28732970356941223
+    y: -0.24049541354179382
+    z: 0.5042148232460022
+  orientation:
+    x: -0.27363259215429686
+    y: 0.8646208827876838
+    z: -0.41941276413342454
+    w: 0.040606241396206555
+---
+header:
+  stamp:
+    sec: 1757562266
+    nanosec: 933629639
+  frame_id: stereo_gazebo_right_camera_optical_frame
+pose:
+  position:
+    x: -0.28112876415252686
+    y: -0.23469997942447662
+    z: 0.4922388792037964
+  orientation:
+    x: -0.327383897957701
+    y: 0.8577929454200202
+    z: -0.396239794055656
+    w: -0.0022520551500679253
+

@@ -1,0 +1,10 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: Robot600_12
+    relative_path: urdf/Robot600_12.urdf
+  srdf:
+    relative_path: config/Robot600_12.srdf
+  package_settings:
+    author_name: starcheng
+    author_email: 1335929010@qq.com
+    generated_timestamp: 1758328549

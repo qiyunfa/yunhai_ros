@@ -1,0 +1,10 @@
+build/**
+install/**
+log/**
+Log/**
+*.pyc
+__pycache__/
+*__pycache__/
+*.Identifier
+yunhai_robot/yunhai_robot/sdk/**
+yunhai_robot/build.py

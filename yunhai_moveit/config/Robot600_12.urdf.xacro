@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="Robot600_12">
+    <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
+
+    <!-- Import Robot600_12 urdf file -->
+    <xacro:include filename="$(find Robot600_12)/urdf/Robot600_12.urdf" />
+
+    <!-- Import control_xacro -->
+    <xacro:include filename="Robot600_12.ros2_control.xacro" />
+
+
+    <xacro:Robot600_12_ros2_control name="FakeSystem" initial_positions_file="$(arg initial_positions_file)"/>
+
+</robot>
